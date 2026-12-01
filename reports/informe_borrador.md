@@ -16,7 +16,7 @@
 |---|---|
 | Hugo Flores | Coordinación, objetivos, hipótesis e integración |
 | Roger | Análisis exploratorio de datos (EDA) |
-| Deivis | Análisis factorial |
+| Deivis Guivar | Análisis factorial |
 | Ana | Clusterización y validación |
 | Miguel | Perfilamiento, estrategias y conclusiones |
 
